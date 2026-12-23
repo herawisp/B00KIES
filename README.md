@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/herawisp/herawisp/main/GIF/B00%21KIES_LowQuality.gif" width="100%" alt="B00!KIES gameplay">
+</p>
+
 ## Developer & Contributions
 **Dicco** (Game Designer, Programmer & Pixel Artist)
 
